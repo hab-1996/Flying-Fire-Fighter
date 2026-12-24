@@ -3,9 +3,9 @@
 **A radio-controlled hexacopter for a high-rise firefighting concept**  
 G. H. Patel College of Engineering and Technology · Electronics and Communication Engineering · December 2019 – May 2020
 
-[![Outdoor test showing the hexacopter lifting off and climbing](images/takeoff.gif)](videos/flight-test.mp4)
+![Full 24-second flight test showing takeoff and climb](images/flight-test.gif)
 
-[Full flight test · 24 seconds, silent](videos/flight-test.mp4) · [One-page project portfolio](docs/project-portfolio.pdf) · [Aircraft before takeoff](images/hexacopter.png)
+[Download the original-resolution MP4 · 4.9 MB, silent](https://raw.githubusercontent.com/hab-1996/Flying-Fire-Fighter/main/videos/flight-test.mp4) · [One-page project portfolio](docs/project-portfolio.pdf) · [Aircraft before takeoff](images/hexacopter.png)
 
 ## What we built
 
